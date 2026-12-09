@@ -218,6 +218,14 @@ a:focus-visible {
     font-weight: 650;
 }
 
+.research-content > ul > li > p:first-child > a {
+    margin-inline-start: 0.25em;
+    font-size: 0.875em;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
 .research-content > ul > li > p + p {
     margin: 0.2rem 0 0;
     color: var(--muted);
