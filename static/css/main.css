@@ -203,6 +203,14 @@ a:focus-visible {
     margin-bottom: 0;
 }
 
+.research-content > h3 {
+    font-size: 1.2rem;
+}
+
+.research-content > h3:not(:first-child) {
+    margin-top: 2.1rem;
+}
+
 .research-content > ul {
     list-style: none;
     padding: 0;
