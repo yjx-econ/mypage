@@ -25,15 +25,13 @@
 
   4. Green Criteria in R&D Policy: Innovation, Pollution, and Welfare (with Hongyu Nian, Huanhuan Wang, and Zhiwei Xu). [[Paper]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4974208)
 
-  5. Credit Frictions and Industrial Policy: Evidence from China (with Huanhuan Wang, Zhiwei Xu, and Zhiqiang Zhang).
-
-  6. Policy Spillovers and Boom-Bust Cycles in Housing Markets. [[Paper]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5711649)
+  5. Policy Spillovers and Boom-Bust Cycles in Housing Markets. [[Paper]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5711649)
    
-  7. A Political Model of China's Macroeconomy (with Zhiwei Xu and Zhewei Zhang). [[Paper]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5328567)
+  6. A Political Model of China's Macroeconomy (with Zhiwei Xu and Zhewei Zhang). [[Paper]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5328567)
 
-  8. 僵尸企业、信贷错配与宏观系统风险（合作者：董丰、许志伟）.
+  7. 僵尸企业、信贷错配与宏观系统风险（合作者：董丰、许志伟）.
   
-  9. 目标与均衡：央地策略互动的理论视角（合作者：许志伟、张哲玮）.
+  8. 目标与均衡：央地策略互动的理论视角（合作者：许志伟、张哲玮）.
 
 <br> 
 
