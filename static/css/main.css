@@ -218,7 +218,6 @@ a:focus-visible {
 
 .research-content > ul > li {
     padding-block: 0.75rem;
-    border-bottom: 1px solid var(--line);
 }
 
 .research-content > ul > li > p:first-child {
