@@ -1,65 +1,47 @@
+async function fetchText(path) {
+    const response = await fetch(path);
+    if (!response.ok) {
+        throw new Error(`${path} returned HTTP ${response.status}`);
+    }
+    return response.text();
+}
 
-
-const content_dir = 'contents/'
-const config_file = 'config.yml'
-const section_names = ['home', 'publications', 'awards', 'project', 'service']
-
-
-window.addEventListener('DOMContentLoaded', event => {
-
-    // Activate Bootstrap scrollspy on the main nav element
-    const mainNav = document.body.querySelector('#mainNav');
-    if (mainNav) {
-        new bootstrap.ScrollSpy(document.body, {
-            target: '#mainNav',
-            offset: 74,
-        });
-    };
-
-    // Collapse responsive navbar when toggler is visible
-    const navbarToggler = document.body.querySelector('.navbar-toggler');
-    const responsiveNavItems = [].slice.call(
-        document.querySelectorAll('#navbarResponsive .nav-link')
-    );
-    responsiveNavItems.map(function (responsiveNavItem) {
-        responsiveNavItem.addEventListener('click', () => {
-            if (window.getComputedStyle(navbarToggler).display !== 'none') {
-                navbarToggler.click();
+async function loadConfig() {
+    try {
+        const yaml = await fetchText('contents/config.yml');
+        const config = jsyaml.load(yaml);
+        for (const element of document.querySelectorAll('[data-config]')) {
+            const value = config?.[element.id];
+            if (typeof value === 'string' && value.trim()) {
+                element.textContent = value;
             }
-        });
-    });
+        }
+    } catch (error) {
+        console.warn('Using the default site text.', error);
+    }
+}
 
+async function renderSection(section) {
+    const path = section.dataset.markdown;
+    try {
+        const markdown = await fetchText(path);
+        section.innerHTML = marked.parse(markdown, { mangle: false, headerIds: false });
+    } catch (error) {
+        const fallback = document.createElement('p');
+        const link = document.createElement('a');
+        link.href = path;
+        link.textContent = 'Open the content file';
+        fallback.append('This section could not be loaded. ', link, '.');
+        section.replaceChildren(fallback);
+        console.warn('Could not render a content section.', error);
+    }
+}
 
-    // Yaml
-    fetch(content_dir + config_file)
-        .then(response => response.text())
-        .then(text => {
-            const yml = jsyaml.load(text);
-            Object.keys(yml).forEach(key => {
-                try {
-                    document.getElementById(key).innerHTML = yml[key];
-                } catch {
-                    console.log("Unknown id and value: " + key + "," + yml[key].toString())
-                }
-
-            })
-        })
-        .catch(error => console.log(error));
-
-
-    // Marked
-    marked.use({ mangle: false, headerIds: false })
-    section_names.forEach((name, idx) => {
-        fetch(content_dir + name + '.md')
-            .then(response => response.text())
-            .then(markdown => {
-                const html = marked.parse(markdown);
-                document.getElementById(name + '-md').innerHTML = html;
-            }).then(() => {
-                // MathJax
-                MathJax.typeset();
-            })
-            .catch(error => console.log(error));
-    })
-
-}); 
+const initialHash = window.location.hash;
+const sections = Array.from(document.querySelectorAll('[data-markdown]'));
+Promise.all([loadConfig(), ...sections.map(renderSection)]).then(() => {
+    // Content loaded above a section can move the target of a direct link.
+    if (initialHash && window.location.hash === initialHash) {
+        document.getElementById(initialHash.slice(1))?.scrollIntoView();
+    }
+});
