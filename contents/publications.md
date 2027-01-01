@@ -36,7 +36,7 @@
 
 - The Nexus of Entrepreneurship and Credit Market: A Tale of Two Frictions [\[Paper\]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7386698)
 
-  With Yicheng Wang, Zhiwei Xu, and Liyan Yang· R&R at *Management Science.*
+  With Yicheng Wang, Zhiwei Xu, and Liyan Yang · R&R at *Management Science.*
 
 - Green Criteria in R&D Policy: Innovation, Pollution, and Welfare [\[Paper\]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4974208)
 
