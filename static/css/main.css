@@ -239,6 +239,10 @@ a:focus-visible {
     font-size: 0.925rem;
 }
 
+.research-content .journal-name {
+    color: #25567a;
+}
+
 .research-content > ol > li + li,
 #service-md > ul > li + li {
     margin-top: 0.5rem;
