@@ -40,7 +40,7 @@
 
 - Green Criteria in R&D Policy: Innovation, Pollution, and Welfare [\[Paper\]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4974208)
 
-  With Hongyu Nian, Huanhuan Wang, and Zhiwei Xu
+  With Hongyu Nian, Huanhuan Wang, and Zhiwei Xu· R&R at *Management Science.*
 
 - Policy Spillovers and Boom-Bust Cycles in Housing Markets [\[Paper\]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5711649)
 
