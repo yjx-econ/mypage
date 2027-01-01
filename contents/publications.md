@@ -2,7 +2,7 @@
 
 - Debt Management and Strategic Interactions in Top-down Bureaucracy: Evidence from China [\[Paper\]](https://www.sciencedirect.com/science/article/pii/S0166046226000955?via%3Dihub)
 
-  With Xi Qu, Zhiwei Xu, and Xinyu Zhan · *Regional Science and Urban Economics* · 2026 (forthcoming)
+  With Xi Qu, Zhiwei Xu, and Xinyu Zhan · *Regional Science and Urban Economics* · 2027
 
 - The Pricing of Local Government Bonds in China: A Bank-government Relationship Perspective [\[Paper\]](https://www.sciencedirect.com/science/article/pii/S1043951X25000987)
 
